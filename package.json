@@ -1,8 +1,11 @@
 {
-  "name": "crunchbase-mcp-server",
+  "name": "@iflow-mcp/crunchbase-mcp-server",
   "version": "1.0.0",
   "main": "build/index.js",
   "type": "module",
+  "bin": {
+    "crunchbase-mcp-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
